@@ -1,0 +1,596 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		5023B0FE2EA2DFDA00B22F31 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5023B0DF2EA2DFD800B22F31 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5023B0E62EA2DFD800B22F31;
+			remoteInfo = "Counter advanced";
+		};
+		5023B1082EA2DFDA00B22F31 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5023B0DF2EA2DFD800B22F31 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5023B0E62EA2DFD800B22F31;
+			remoteInfo = "Counter advanced";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		5023B0E72EA2DFD800B22F31 /* Counter advanced.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Counter advanced.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		5023B0FD2EA2DFDA00B22F31 /* Counter advancedTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Counter advancedTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		5023B1072EA2DFDA00B22F31 /* Counter advancedUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Counter advancedUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		5023B10F2EA2DFDA00B22F31 /* Exceptions for "Counter advanced" folder in "Counter advanced" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 5023B0E62EA2DFD800B22F31 /* Counter advanced */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		5023B0E92EA2DFD800B22F31 /* Counter advanced */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				5023B10F2EA2DFDA00B22F31 /* Exceptions for "Counter advanced" folder in "Counter advanced" target */,
+			);
+			path = "Counter advanced";
+			sourceTree = "<group>";
+		};
+		5023B1002EA2DFDA00B22F31 /* Counter advancedTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Counter advancedTests";
+			sourceTree = "<group>";
+		};
+		5023B10A2EA2DFDA00B22F31 /* Counter advancedUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Counter advancedUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		5023B0E42EA2DFD800B22F31 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5023B0FA2EA2DFDA00B22F31 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5023B1042EA2DFDA00B22F31 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		5023B0DE2EA2DFD800B22F31 = {
+			isa = PBXGroup;
+			children = (
+				5023B0E92EA2DFD800B22F31 /* Counter advanced */,
+				5023B1002EA2DFDA00B22F31 /* Counter advancedTests */,
+				5023B10A2EA2DFDA00B22F31 /* Counter advancedUITests */,
+				5023B0E82EA2DFD800B22F31 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5023B0E82EA2DFD800B22F31 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5023B0E72EA2DFD800B22F31 /* Counter advanced.app */,
+				5023B0FD2EA2DFDA00B22F31 /* Counter advancedTests.xctest */,
+				5023B1072EA2DFDA00B22F31 /* Counter advancedUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5023B0E62EA2DFD800B22F31 /* Counter advanced */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5023B1102EA2DFDA00B22F31 /* Build configuration list for PBXNativeTarget "Counter advanced" */;
+			buildPhases = (
+				5023B0E32EA2DFD800B22F31 /* Sources */,
+				5023B0E42EA2DFD800B22F31 /* Frameworks */,
+				5023B0E52EA2DFD800B22F31 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				5023B0E92EA2DFD800B22F31 /* Counter advanced */,
+			);
+			name = "Counter advanced";
+			packageProductDependencies = (
+			);
+			productName = "Counter advanced";
+			productReference = 5023B0E72EA2DFD800B22F31 /* Counter advanced.app */;
+			productType = "com.apple.product-type.application";
+		};
+		5023B0FC2EA2DFDA00B22F31 /* Counter advancedTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5023B1152EA2DFDA00B22F31 /* Build configuration list for PBXNativeTarget "Counter advancedTests" */;
+			buildPhases = (
+				5023B0F92EA2DFDA00B22F31 /* Sources */,
+				5023B0FA2EA2DFDA00B22F31 /* Frameworks */,
+				5023B0FB2EA2DFDA00B22F31 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5023B0FF2EA2DFDA00B22F31 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				5023B1002EA2DFDA00B22F31 /* Counter advancedTests */,
+			);
+			name = "Counter advancedTests";
+			packageProductDependencies = (
+			);
+			productName = "Counter advancedTests";
+			productReference = 5023B0FD2EA2DFDA00B22F31 /* Counter advancedTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		5023B1062EA2DFDA00B22F31 /* Counter advancedUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5023B1182EA2DFDA00B22F31 /* Build configuration list for PBXNativeTarget "Counter advancedUITests" */;
+			buildPhases = (
+				5023B1032EA2DFDA00B22F31 /* Sources */,
+				5023B1042EA2DFDA00B22F31 /* Frameworks */,
+				5023B1052EA2DFDA00B22F31 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5023B1092EA2DFDA00B22F31 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				5023B10A2EA2DFDA00B22F31 /* Counter advancedUITests */,
+			);
+			name = "Counter advancedUITests";
+			packageProductDependencies = (
+			);
+			productName = "Counter advancedUITests";
+			productReference = 5023B1072EA2DFDA00B22F31 /* Counter advancedUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5023B0DF2EA2DFD800B22F31 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					5023B0E62EA2DFD800B22F31 = {
+						CreatedOnToolsVersion = 26.0.1;
+					};
+					5023B0FC2EA2DFDA00B22F31 = {
+						CreatedOnToolsVersion = 26.0.1;
+						TestTargetID = 5023B0E62EA2DFD800B22F31;
+					};
+					5023B1062EA2DFDA00B22F31 = {
+						CreatedOnToolsVersion = 26.0.1;
+						TestTargetID = 5023B0E62EA2DFD800B22F31;
+					};
+				};
+			};
+			buildConfigurationList = 5023B0E22EA2DFD800B22F31 /* Build configuration list for PBXProject "Counter advanced" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 5023B0DE2EA2DFD800B22F31;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 5023B0E82EA2DFD800B22F31 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5023B0E62EA2DFD800B22F31 /* Counter advanced */,
+				5023B0FC2EA2DFDA00B22F31 /* Counter advancedTests */,
+				5023B1062EA2DFDA00B22F31 /* Counter advancedUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5023B0E52EA2DFD800B22F31 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5023B0FB2EA2DFDA00B22F31 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5023B1052EA2DFDA00B22F31 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5023B0E32EA2DFD800B22F31 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5023B0F92EA2DFDA00B22F31 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5023B1032EA2DFDA00B22F31 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		5023B0FF2EA2DFDA00B22F31 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5023B0E62EA2DFD800B22F31 /* Counter advanced */;
+			targetProxy = 5023B0FE2EA2DFDA00B22F31 /* PBXContainerItemProxy */;
+		};
+		5023B1092EA2DFDA00B22F31 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5023B0E62EA2DFD800B22F31 /* Counter advanced */;
+			targetProxy = 5023B1082EA2DFDA00B22F31 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		5023B1112EA2DFDA00B22F31 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LD282VCB3H;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Counter advanced/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.d.s.pakhomov.Counter-advanced";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		5023B1122EA2DFDA00B22F31 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LD282VCB3H;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Counter advanced/Info.plist";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.d.s.pakhomov.Counter-advanced";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		5023B1132EA2DFDA00B22F31 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = LD282VCB3H;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		5023B1142EA2DFDA00B22F31 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = LD282VCB3H;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		5023B1162EA2DFDA00B22F31 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LD282VCB3H;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.d.s.pakhomov.Counter-advancedTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Counter advanced.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Counter advanced";
+			};
+			name = Debug;
+		};
+		5023B1172EA2DFDA00B22F31 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LD282VCB3H;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.d.s.pakhomov.Counter-advancedTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Counter advanced.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Counter advanced";
+			};
+			name = Release;
+		};
+		5023B1192EA2DFDA00B22F31 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LD282VCB3H;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.d.s.pakhomov.Counter-advancedUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Counter advanced";
+			};
+			name = Debug;
+		};
+		5023B11A2EA2DFDA00B22F31 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LD282VCB3H;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.d.s.pakhomov.Counter-advancedUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Counter advanced";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5023B0E22EA2DFD800B22F31 /* Build configuration list for PBXProject "Counter advanced" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5023B1132EA2DFDA00B22F31 /* Debug */,
+				5023B1142EA2DFDA00B22F31 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5023B1102EA2DFDA00B22F31 /* Build configuration list for PBXNativeTarget "Counter advanced" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5023B1112EA2DFDA00B22F31 /* Debug */,
+				5023B1122EA2DFDA00B22F31 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5023B1152EA2DFDA00B22F31 /* Build configuration list for PBXNativeTarget "Counter advancedTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5023B1162EA2DFDA00B22F31 /* Debug */,
+				5023B1172EA2DFDA00B22F31 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5023B1182EA2DFDA00B22F31 /* Build configuration list for PBXNativeTarget "Counter advancedUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5023B1192EA2DFDA00B22F31 /* Debug */,
+				5023B11A2EA2DFDA00B22F31 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5023B0DF2EA2DFD800B22F31 /* Project object */;
+}
